@@ -10,7 +10,6 @@ public class Palindrome {
         int num = sc.nextInt();
         int original = num;
         int reverse = 0;
-        git --version
 
         while (num != 0) {
             int digit = num % 10;
